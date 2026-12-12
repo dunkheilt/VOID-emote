@@ -681,7 +681,7 @@ local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
 local Window = Rayfield:CreateWindow({
    Name = "🎵 VOID Music Hub",
    LoadingTitle = "VOID Song Hub",
-   LoadingSubtitle = "Instagram : @1._yuvr2j",
+   LoadingSubtitle = "Instagram : @d0002_4",
    ConfigurationSaving = {
       Enabled = false
    },
@@ -691,7 +691,7 @@ local Window = Rayfield:CreateWindow({
 
 Rayfield:Notify({
     Title = "Important Notice",
-    Content = "If you want to add your Song on my script or If you find any bugs, DM me on Instagram: @1._yuvr2j",
+    Content = "If you want to add your Song on my script or If you find any bugs, DM me on Instagram: @d0002_4",
     Duration = 10,
     Image = 4483362458,
 })
@@ -730,7 +730,7 @@ end)
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
-local DEV_USERS = {"N0T_Z0RO100", "", ""}
+local DEV_USERS = {"RMSS_2012", "", ""}
 getgenv().AJ_SCRIPT_USER = true
 
 
